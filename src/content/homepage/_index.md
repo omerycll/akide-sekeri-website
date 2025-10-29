@@ -1,51 +1,54 @@
 ---
 # Banner
 banner:
-  title: "The Ultimate Starter Template You Need To Start Your Next Project"
-  content: "Nextplate is a free starter template built with Next and TailwindCSS, providing everything you need to jumpstart your Next project and save valuable time."
+  title: "Welcome to Akide Şekeri - The Sweetest Match-3 Adventure!"
+  content: "Experience the most delightful puzzle game on mobile! Match colorful candies, complete exciting levels, and enjoy endless fun in this addictive match-3 adventure."
   image: "/images/banner.png"
   button:
     enable: true
-    label: "Get Started For Free"
-    link: "https://github.com/zeon-studio/nextplate"
+    label: "Download Now"
+    link: "#download"
 
 # Features
 features:
-  - title: "What's Included in Nextplate"
+  - title: "Why Players Love Akide Şekeri"
     image: "/images/service-1.png"
-    content: "Nextplate is a comprehensive starter template that includes everything you need to get started with your Next project. What's Included in Nextplate"
+    content: "Akide Şekeri offers an engaging puzzle experience with beautiful graphics and smooth gameplay that will keep you entertained for hours."
     bulletpoints:
-      - "10+ Pre-build pages"
-      - "95+ Google Pagespeed Score"
-      - "Build with Next and TailwindCSS for easy and customizable styling"
-      - "Fully responsive on all devices"
-      - "SEO-optimized for better search engine rankings"
-      - "**Open-source and free** for personal and commercial use"
+      - "Hundreds of challenging and fun levels"
+      - "Stunning graphics and smooth animations"
+      - "Daily rewards and special events"
+      - "Easy to learn, hard to master gameplay"
+      - "Play offline - no internet connection required"
+      - "**Free to play** with optional in-app purchases"
     button:
       enable: false
       label: "Get Started Now"
       link: "#"
 
-  - title: "Discover the Key Features Of Next"
+  - title: "Exciting Game Features"
     image: "/images/service-2.png"
-    content: "Next is an all-in-one web framework for building fast, content-focused websites. It offers a range of exciting features for developers and website creators. Some of the key features are:"
+    content: "Discover what makes Akide Şekeri the most addictive match-3 game on mobile. Packed with features that will keep you coming back for more!"
     bulletpoints:
-      - "Zero JS, by default: No JavaScript runtime overhead to slow you down."
-      - "Customizable: Tailwind, MDX, and 100+ other integrations to choose from."
-      - "UI-agnostic: Supports React, Preact, Svelte, Vue, Solid, Lit and more."
+      - "Match 3 or more candies to clear them from the board"
+      - "Create powerful combos and special candy boosters"
+      - "Compete with friends on the leaderboard"
+      - "Unlock new worlds with unique challenges"
+      - "Regular updates with new levels and features"
     button:
       enable: true
-      label: "Get Started Now"
-      link: "https://github.com/zeon-studio/nextplate"
+      label: "Learn More"
+      link: "/about"
 
-  - title: "The Top Reasons to Choose Next for Your Next Project"
+  - title: "Perfect For Everyone"
     image: "/images/service-3.png"
-    content: "With Next, you can build modern and content-focused websites without sacrificing performance or ease of use."
+    content: "Whether you're a casual gamer or a puzzle enthusiast, Akide Şekeri offers the perfect gaming experience for all ages and skill levels."
     bulletpoints:
-      - "Instantly load static sites for better user experience and SEO."
-      - "Intuitive syntax and support for popular frameworks make learning and using Next a breeze."
-      - "Use any front-end library or framework, or build custom components, for any project size."
-      - "Built on cutting-edge technology to keep your projects up-to-date with the latest web standards."
+      - "Family-friendly content suitable for all ages"
+      - "Quick gaming sessions perfect for on-the-go play"
+      - "Strategic gameplay that challenges your mind"
+      - "Relaxing and stress-free entertainment"
+      - "No time pressure - play at your own pace"
     button:
       enable: false
       label: ""
